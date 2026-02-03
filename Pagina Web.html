@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página personal informativa de Osias">
+    <title>Osias - Página Personal</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Osias</h1>
+        <p>Estudiante de Desarrollo Web</p>
+        
+        <nav>
+            <ul>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#horario">Horario de Estudio</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección Sobre mí -->
+        <section id="sobre-mi">
+            <h2>Sobre mí</h2>
+            <article>
+                <p>Soy <strong>Osias</strong>, un estudiante apasionado por el <b>desarrollo web</b> que vive en San Pedro de Macoris, República Dominicana. Actualmente estoy aprendiendo los fundamentos de HTML y CSS para construir mis primeras páginas web.</p>
+                <p>Mi objetivo es convertirme en un desarrollador profesional y crear soluciones digitales útiles para las personas.</p>
+                <img src="/assets/img/WhatsApp Image 2026-02-01 at 8.06.00 PM.jpeg" alt="Foto de perfil de Osias">
+            </article>
+        </section>
+
+        <!-- Sección Hobbies -->
+        <section id="hobbies">
+            <h2>Hobbies e Intereses</h2>
+            <ul>
+                <li>Desarrollo web y programación</li>
+                <li>Escuchar musica </li>
+                <li>Ejercitarme </li>
+                <li>Leer libros de tecnología y ciencia ficción</li>
+                <li>Ver documentales sobre historia y naturaleza</li>
+            </ul>
+        </section>
+
+        <!-- Sección Tabla -->
+        <section id="horario">
+            <h2>Mi Horario de Estudio Semanal</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Día</th>
+                        <th>Mañana</th>
+                        <th>Tarde</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Lunes</td>
+                        <td>9:00 - 11:00 HTML</td>
+                        <td>14:00 - 16:00 CSS</td>
+                    </tr>
+                    <tr>
+                        <td>Martes</td>
+                        <td>9:00 - 11:00 JavaScript básico</td>
+                        <td>14:00 - 15:30 Práctica</td>
+                    </tr>
+                    <tr>
+                        <td>Miércoles</td>
+                        <td>9:00 - 10:30 Git y GitHub</td>
+                        <td>14:00 - 16:00 Proyecto personal</td>
+                    </tr>
+                    <tr>
+                        <td>Jueves</td>
+                        <td>9:00 - 11:00 HTML/CSS avanzado</td>
+                        <td>14:00 - 15:30 Revisión</td>
+                    </tr>
+                    <tr>
+                        <td>Viernes</td>
+                        <td>9:00 - 10:30 Flexbox y Grid</td>
+                        <td>Libre / Proyectos</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Sección Contacto -->
+
+        <section id="contacto">
+  <h2>Contacto</h2>
+
+  <form action="https://formsubmit.co/osiassuriel56@gmail.com" method="POST">
+    
+    <label>Nombre completo:</label>
+    <input type="text" name="nombre" required>
+
+    <label>Correo electrónico:</label>
+    <input type="email" name="email" required>
+
+    <label>Mensaje:</label>
+    <textarea name="mensaje" required></textarea>
+
+    <!-- Evita spam -->
+    <input type="hidden" name="_captcha" value="false">
+
+    <button type="submit">Enviar mensaje</button>
+  </form>
+</section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Osias. Todos los derechos reservados.</p>
+        <p>Proyecto de inicio - Introducción al Desarrollo Web</p>
+    </footer>
+</body>
+</html>
